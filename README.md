@@ -5,6 +5,8 @@
     ESCC - ENSIA’s Sports & Culture Club
 </h1>
 
+**Documentation:** [docs.mohaned.space/escc](https://docs.mohaned.space/escc)
+
 A modern, fast, fully responsive website for the **ENSIA Sports & Culture Club (ESCC)**.
 Built to highlight the club’s events, departments, upcoming initiatives, and leadership team, with clean navigation, optimized images, and smooth UX.
 
